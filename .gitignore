@@ -1,0 +1,15 @@
+*.class
+*.jar
+*.war
+
+.DS_Store
+Thumbs.db
+
+.vscode/
+.idea/
+*.iml
+.metadata/
+bin/
+out/
+
+data/tasks.csv
